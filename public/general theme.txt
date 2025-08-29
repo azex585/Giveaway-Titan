@@ -1,0 +1,69 @@
+Theme Reference for GiveawaysTitan
+==================================
+
+Fonts:
+- Headings: 'Playfair Display', serif
+- Body: 'Montserrat', sans-serif
+
+Color Palette:
+- Gold: #D4A642
+- Bronze: #8B5A2B
+- Dark Brown: #4B2E1A
+- Red: #D94F45
+- Gray: #5A5A5A
+- Beige: #F5E6D3
+- Off-White: #FAF9F6
+- Text: #2B1B10
+
+CSS Variables:
+:root {
+  --gold: #D4A642;
+  --bronze: #8B5A2B;
+  --dark-brown: #4B2E1A;
+  --red: #D94F45;
+  --gray: #5A5A5A;
+  --beige: #F5E6D3;
+  --off-white: #FAF9F6;
+  --text: #2B1B10;
+  --shadow-light: rgba(75, 46, 26, 0.08);
+  --shadow-medium: rgba(75, 46, 26, 0.15);
+  --transition-smooth: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+}
+
+General Style:
+- Modern, clean, and premium look
+- Use gradients for headers and section dividers
+- Drop shadows for brand images and cards
+- Responsive design for all devices
+- Smooth transitions and subtle animations
+- Section titles with gold underline
+- Cards with rounded corners and gold accent borders
+- Buttons: Gold gradient, rounded, bold text
+
+Header:
+- Gradient background (dark brown to bronze)
+- Brand logo and wordmark with drop shadow
+- Only Login and Sign Up buttons in navigation
+
+Main Content:
+- Centered hero section with large logo and description
+- "How It Works" section with step cards and icons
+- Social badges for Instagram, TikTok, Twitter, Facebook
+- Live indicator for drawing step
+
+Participate CTA:
+- Large gold button, bold, rounded
+- Section divider with gold/red gradient
+
+Animations:
+- Reveal on scroll for sections/cards
+- Floating and pulse for icons
+
+Accessibility:
+- Focus outlines for buttons and badges
+
+Print Styles:
+- Hide header, CTA, and dividers
+- Main content in black on white
+
+Reference this file for all future page and component designs to maintain a consistent brand theme.
